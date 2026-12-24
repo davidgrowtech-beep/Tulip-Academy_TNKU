@@ -4,7 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Precious Skill Learning Academy | Advanced Trading Skills</title>
-  <meta name="description" content="Precious Skill Learning Academy - Learn Advanced Trading Skills in Hindi & English. Educational Telegram Channel." />
+  <meta name="description" content="Precious Skill Learning Academy - Learn Advanced Trading Skills in Hindi & English. Telegram channel: Gautam Stock Learner." />
+
+  <link rel="preconnect" href="https://connect.facebook.net" />
+  <link rel="preconnect" href="https://t.me" />
 
   <!-- Meta Pixel Code (Pixel ID: 29944501691840935) -->
   <script>
@@ -80,7 +83,7 @@
 
     /* Hero Section */
     .hero {
-      background: linear-gradient(135deg, #064e3b 0%, #0f9d58 100%);
+      background: linear-gradient(135deg, #064e3b 0%, #0b7a45 100%);
       color: var(--white);
       padding: 28px 20px;
       border-radius: 16px;
@@ -133,11 +136,6 @@
       transform: translateY(-2px);
     }
 
-    .cta-btn.disabled {
-      pointer-events: none;
-      opacity: 0.75;
-    }
-
     .cta-subtext {
       font-size: 0.8rem;
       margin-top: 10px;
@@ -185,21 +183,19 @@
       font-size: 0.9rem;
     }
 
-    /* Advertised By */
-    .advertised {
-      text-align: center;
-      font-size: 0.95rem;
-      padding: 14px;
-      background: #e2e8f0;
-      border-radius: 12px;
-      margin-bottom: 14px;
-      font-weight: 600;
+    /* Agency branding */
+    .srs {
+      display: flex; align-items: center; justify-content: center; gap: 9px;
+      width: max-content; margin: 22px auto 0; padding: 12px 22px;
+      border-radius: 50px; color: #fff; text-decoration: none; font-size: 0.95rem;
+      background: linear-gradient(110deg, #111827 35%, #0b7a45 50%, #111827 65%);
+      background-size: 250% 100%; animation: srs-shine 3.5s linear infinite;
     }
+    .srs-dot { width: 9px; height: 9px; border-radius: 50%; background: #34d399; animation: srs-pulse 1.6s ease-out infinite; }
+    @keyframes srs-shine { from { background-position: 125% 0; } to { background-position: -125% 0; } }
+    @keyframes srs-pulse { from { box-shadow: 0 0 0 0 rgba(52,211,153,.7); } to { box-shadow: 0 0 0 10px rgba(52,211,153,0); } }
 
-    .advertised a {
-      color: #0f766e;
-      text-decoration: underline;
-    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 
     /* Footer Disclaimer */
     .footer {
@@ -233,13 +229,13 @@
 
     <!-- Header with Logo -->
     <header class="header">
-      <img src="logo.jpeg" alt="Precious Skill Learning Academy Logo" class="logo-img" />
+      <img src="logo.jpeg" alt="Precious Skill Learning Academy Logo" class="logo-img" fetchpriority="high" onerror="this.style.display='none'" />
       <div class="academy-name">Precious Skill Learning Academy</div>
     </header>
 
     <!-- Hero Section -->
     <section class="hero">
-      <div class="badge">📚 Free Educational Channel / फ्री एजुकेशनल चैनल</div>
+      <div class="badge">📚 Free Telegram Channel / फ्री टेलीग्राम चैनल</div>
       <h1>Master Advanced Trading Skills<br>एडवांस्ड ट्रेडिंग स्किल्स सीखें</h1>
       <p>
         Learn Stock Market, Price Action & Risk Management in simple Hindi & English.<br>
@@ -250,15 +246,14 @@
       <a 
         id="telegramBtn"
         href="https://t.me/+xqeyD1nNdUYwNGE1"
-        target="_blank"
-        rel="noopener noreferrer"
         class="cta-btn"
       >
         👉 Join Telegram Channel Now<br>
         <span style="font-size:0.92rem;">अभी टेलीग्राम चैनल जॉइन करें</span>
       </a>
       <div class="cta-subtext">
-        100% Educational Content • No Fake Promises
+        You will join: <strong>Gautam Stock Learner</strong> on Telegram<br>
+        आप टेलीग्राम पर <strong>Gautam Stock Learner</strong> चैनल जॉइन करेंगे
       </div>
     </section>
 
@@ -291,95 +286,57 @@
       <a 
         id="telegramBtnBottom"
         href="https://t.me/+xqeyD1nNdUYwNGE1"
-        target="_blank"
-        rel="noopener noreferrer"
         class="cta-btn"
-        style="background:#0f9d58; color:#ffffff;"
+        style="background:#0b7a45; color:#ffffff;"
       >
         🚀 Join Telegram Channel / चैनल जॉइन करें
       </a>
     </section>
 
-    <!-- Advertised By (Just above Footer) -->
-    <div class="advertised">
-      Advertises by : SRS Marketing Agency — 
-      <a href="https://t.me/srsagency" target="_blank" rel="noopener noreferrer">t.me/srsagency</a>
-    </div>
-
-    <!-- Footer Disclaimer -->
+    <!-- Risk notice -->
     <footer class="footer">
-      <p><strong>Disclaimer:</strong> This channel is only for educational purposes we not recommend any investment.</p>
-      <p>यह चैनल केवल शैक्षिक उद्देश्यों के लिए है, हम किसी भी निवेश की सलाह नहीं देते हैं।</p>
+      <p><strong>Risk notice:</strong> The linked channel posts daily trading calls and market updates. Trading involves risk and you can lose money. No profit or accuracy is guaranteed.</p>
+      <p>इस चैनल पर रोज़ ट्रेडिंग कॉल्स और मार्केट अपडेट आते हैं। ट्रेडिंग में जोखिम है और पैसा डूब सकता है। किसी मुनाफे या एक्यूरेसी की गारंटी नहीं है।</p>
     </footer>
+
+    <!-- Agency branding -->
+    <a class="srs" href="https://t.me/srsagency"><span class="srs-dot"></span>Ads by <b>SRS Agency</b></a>
 
   </div>
 
-  <!-- Meta Pixel Lead Event + Anti-Fake / Duplicate Click Script -->
   <script>
     (function () {
-      const TELEGRAM_URL = "https://t.me/+xqeyD1nNdUYwNGE1";
-      let isRedirected = false;
+      var leadSent = false;
+      var ctas = document.querySelectorAll('a.cta-btn');
 
-      // Meta Pixel Standard Lead Event Function
-      function fireLeadEvent() {
-        const eventId = "lead_" + Date.now() + "_" + Math.random().toString(36).substring(2, 10);
-
-        if (typeof fbq === "function") {
-          fbq(
-            "track",
-            "Lead",
-            {
-              content_name: "Precious Skill Learning Academy Telegram Join",
-              content_category: "Advanced Trading Skill Learning",
-              status: "telegram_click"
-            },
-            { eventID: eventId }
-          );
-        }
+      function sendLead() {
+        if (leadSent) return;               // one Lead per visit
+        leadSent = true;
+        if (typeof fbq !== 'function') return;
+        fbq('track', 'Lead', {
+          content_name: 'Precious Skill Learning Academy Telegram Join',
+          content_category: 'Advanced Trading Skill Learning',
+          status: 'telegram_click'
+        }, { eventID: 'lead_' + Date.now() + '_' + Math.random().toString(36).slice(2, 10) });
       }
 
-      function handleTelegramClick(e) {
-        // 1. बॉट/स्क्रिप्ट क्लिक ब्लॉक करें (सिर्फ असली यूजर क्लिक ही मान्य)
-        if (!e.isTrusted) {
+      ctas.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          // Ctrl/Cmd-click and scripted clicks: let the browser handle the link
+          if (!e.isTrusted || e.ctrlKey || e.metaKey || e.shiftKey) return;
           e.preventDefault();
-          return;
-        }
-
-        // 2. डबल-क्लिक / बार-बार क्लिक से फेक रिक्वेस्ट रोकें
-        if (isRedirected) {
-          e.preventDefault();
-          return;
-        }
-
-        e.preventDefault();
-        isRedirected = true;
-
-        const btn1 = document.getElementById("telegramBtn");
-        const btn2 = document.getElementById("telegramBtnBottom");
-        [btn1, btn2].forEach(btn => {
-          if (btn) btn.classList.add("disabled");
+          sendLead();
+          // Give the pixel a moment to send, then ALWAYS open Telegram in this tab.
+          var start = Date.now();
+          (function go() {
+            var ready = window.fbq && window.fbq.callMethod;
+            var waited = Date.now() - start;
+            if ((ready && waited >= 300) || waited >= 900) { window.location.href = a.href; return; }
+            setTimeout(go, 50);
+          })();
         });
+      });
 
-        // 3. Meta Pixel Lead Event फायर करें (1 Click = 1 Lead)
-        fireLeadEvent();
-
-        // 4. Telegram लिंक केवल एक बार खोलें
-        window.open(TELEGRAM_URL, "_blank", "noopener,noreferrer");
-
-        // 5. 4 सेकंड बाद बटन दोबारा एक्टिव करें (अगर यूजर वापस पेज पर आए)
-        setTimeout(() => {
-          isRedirected = false;
-          [btn1, btn2].forEach(btn => {
-            if (btn) btn.classList.remove("disabled");
-          });
-        }, 4000);
-      }
-
-      const btn1 = document.getElementById("telegramBtn");
-      const btn2 = document.getElementById("telegramBtnBottom");
-
-      if (btn1) btn1.addEventListener("click", handleTelegramClick);
-      if (btn2) btn2.addEventListener("click", handleTelegramClick);
     })();
   </script>
 </body>
